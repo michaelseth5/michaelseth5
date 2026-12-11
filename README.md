@@ -37,7 +37,7 @@ My background in finance also drives my interest in capital markets, financial d
 | [![Financial Disclosure Data Pipeline](https://img.shields.io/badge/Financial%20Disclosure%20Data%20Pipeline-C6B0EB?style=flat-square)](https://michael-katongole-fintech-portfolio.vercel.app/#project-details) | Portfolio case study: Python ETL pipeline designed to structure 800+ SEC 10-K filings into validated financial metrics. Standalone repository not published. | Python, SQL, ETL, APIs, data validation |
 | [![ColorStack FinTech Workshop](https://img.shields.io/badge/ColorStack%20FinTech%20Workshop-C6B0EB?style=flat-square)](https://github.com/michaelseth5/Colorstack-Fintech-Workshop) | Full-stack stock research dashboard with ticker search, interactive historical charts, watchlist, company fundamentals, and financial data APIs. | React, Vite, Flask, yfinance, Recharts |
 | [![College Football Monte Carlo Model](https://img.shields.io/badge/College%20Football%20Monte%20Carlo%20Model-C6B0EB?style=flat-square)](https://github.com/michaelseth5/-Monte-Carlo-Simulation-for-College-Football-Team-Rankings) | Probabilistic ranking model using 11 weighted inputs and 3,000+ game simulations to explore playoff scenarios. | Python, NumPy, pandas |
-| [![ColorStack Website](https://img.shields.io/badge/ColorStack%20Website-C6B0EB?style=flat-square)](https://github.com/michaelseth5/Colorstack-utd-website) | Student-community website for events, opportunities, and resources. | Web development |
+| [![ColorStack Website](https://img.shields.io/badge/ColorStack%20Website-C6B0EB?style=flat-square)](https://github.com/michaelseth5/New-ColorStack-Website-2.0-) | Student-community website for events, opportunities, and resources. | Web development |
 
 ---
 
