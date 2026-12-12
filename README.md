@@ -1,6 +1,6 @@
 # Hi, I'm Michael Katongole
 
-**Applied AI, Software Engineering, And Financial Technology.
+Applied AI, Software Engineering, And Financial Technology.
 
 I'm Studying Computer Science At Northeastern University. I'm Interested In Applied AI And Forward-Deployed Engineering: Bringing Machine Learning Models Out Of Notebooks And Into Production For Customers, With Reliable Retrieval Pipelines, Model Evaluation, And Monitoring.
 
