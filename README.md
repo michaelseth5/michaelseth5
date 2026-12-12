@@ -1,10 +1,10 @@
 # Hi, I'm Michael Katongole
 
-**Applied AI, software engineering, and financial technology.**
+**Applied AI, Software Engineering, And Financial Technology.
 
-I'm studying Computer Science at Northeastern University. I'm interested in applied AI and forward-deployed engineering: bringing machine learning models out of notebooks and into production for customers, with reliable retrieval pipelines, model evaluation, and monitoring.
+I'm Studying Computer Science At Northeastern University. I'm Interested In Applied AI And Forward-Deployed Engineering: Bringing Machine Learning Models Out Of Notebooks And Into Production For Customers, With Reliable Retrieval Pipelines, Model Evaluation, And Monitoring.
 
-My background in finance also drives my interest in capital markets, financial databases, and building financial applications.
+My Background In Finance Also Drives My Interest In Capital Markets, Financial Databases, And Building Financial Applications.
 
 [LinkedIn](https://www.linkedin.com/in/michael-k-65b1a8222/) · [Portfolio](https://michael-katongole-fintech-portfolio.vercel.app/#home) · [GitHub](https://github.com/michaelseth5)
 
